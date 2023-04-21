@@ -7,3 +7,5 @@ Here you will find the find a, hopefully, simple run down of all the features an
 ### Open Book User Manual
 
 ### Updating the Open Book
+
+### Submitting Bugs, Feature Requests, or Helping Out
