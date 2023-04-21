@@ -21,16 +21,16 @@ Here you will need to place the Pico on the Open Book into _BOOTSEL mode_ by hol
 1. If methods ii, iii, or iv was performed correctly- holding down and releasing the **BOOTSEL Button** after, you should now see a new _Mass Storage device mounted on your computer_ (like a flash drive) called `RPI-RP2`
 1. Drag and drop `libros-LATEST.uf2` into `RPI-RP2`, the **Pico** will automatically detect the new file, power cycle, and boot
 
-<img src="https://user-images.githubusercontent.com/6147298/233689032-d98f5df7-61f7-4d28-87d1-2128ab1556c6.jpg" width="250" />
+<p align="center"><img src="https://user-images.githubusercontent.com/6147298/233689032-d98f5df7-61f7-4d28-87d1-2128ab1556c6.jpg" width="250" /></p>
 
 ## First Time Boot
 
 If done correctly, with the `babel.bin` file on the **MicroSD card**, you should see the following screen, only the first time - 
 
-<img src="https://user-images.githubusercontent.com/6147298/233689007-2805c98b-d974-4f66-98fa-a1b824f24ee5.jpg" width="250" />
+<p align="center"><img src="https://user-images.githubusercontent.com/6147298/233689007-2805c98b-d974-4f66-98fa-a1b824f24ee5.jpg" width="250" /></p>
 
 Then finally, if left to complete on a correctly assembled device, you should now be at the My Library screen of your new Open Book
 
-<img src="https://user-images.githubusercontent.com/6147298/233691134-51e53867-36b9-4f5a-8c10-d52b8855b87e.jpg" width="250" />
+<p align="center"><img src="https://user-images.githubusercontent.com/6147298/233691134-51e53867-36b9-4f5a-8c10-d52b8855b87e.jpg" width="250" /></p>
 
 You may now, if you wish, delete the `babel.bin` file from your **MicroSD card**. It is no longer needed.
