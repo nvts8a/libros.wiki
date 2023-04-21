@@ -14,7 +14,8 @@ To get started with a assembled Open Book you will need to flash of the latest l
    1. ...with the **Power Switch (C)** in ON position (up towards the **Pico**), and the **USB Cable (D)** plugged into a computer, press the **Reset Button (B)**
    1. ...with the **USB Cable (D)** plugged into a computer, turn the **Power Switch (C)** from OFF to ON (up towards the **Pico**)
    1. ...with the **Power Switch (C)** ON (up towards the **Pico**), plug in the **USB Cable (D)** to a computer
-   1. ...release the **BOOTSEL Button (A)** <img src="https://user-images.githubusercontent.com/6147298/233689032-d98f5df7-61f7-4d28-87d1-2128ab1556c6.jpg" width="250" />
+   1. ...release the **BOOTSEL Button (A)**
+<img src="https://user-images.githubusercontent.com/6147298/233689032-d98f5df7-61f7-4d28-87d1-2128ab1556c6.jpg" width="250" />
 1. If methods b, c, or d was performed correctly- holding down and releasing the **BOOTSEL Button** after, you should now see a new _Mass Storage device mounted on your computer_ (like a flash drive) called `RPI-RP2`
 1. Drag and drop `libros-LATEST.uf2` into `RPI-RP2`, the **Pico** will automatically detect the new file, power cycle and start up
 1. If done correctly, with the `babel.bin` file on the **MicroSD card**, you should see the following screen, only the first time - 
