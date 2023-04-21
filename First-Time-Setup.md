@@ -1,5 +1,3 @@
-# First Time Setup
-
 ## Preparations
 
 To get started with a assembled Open Book you will need to flash of the latest libros firmware to the Raspberry Pi Pico and supply the firmware with a bootstrap file for the first time it loads.
