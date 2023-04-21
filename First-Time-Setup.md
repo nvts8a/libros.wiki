@@ -33,3 +33,4 @@ Then finally, if left to complete on a correctly assembled device, you should no
 
 <img src="https://user-images.githubusercontent.com/6147298/233691134-51e53867-36b9-4f5a-8c10-d52b8855b87e.jpg" width="250" />
 
+You may now, if you wish, delete the `babel.bin` file from your **MicroSD card**. It is no longer needed.
