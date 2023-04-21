@@ -1,0 +1,21 @@
+# Open Book + libros User Manual
+
+Hello! Here you will find the find a, hopefully, simple run down of all the features and controls of an Open Book using the libros firmware.
+
+## Getting Started
+
+To get started with a assembled Open Book you will need to flash of the latest libros firmware to the Raspberry Pi Pico and supply the firmware with a bootstrap file for the first time it loads.
+1. Download the latest [libros firmware](https://github.com/nvts8a/libros/blob/main/releases/libros-LATEST.uf2)
+1. Download the [babel.bin](https://github.com/nvts8a/libros/raw/main/releases/babel.bin) bootstrap file
+1. Using a **FAT32 formatted MicroSD card**, place the `babel.bin` file on it, (Optional- as well as [any book txt files](https://github.com/nvts8a/libros/tree/main/test/resources/short-stories) you may want to have on the device)
+1. Unmount and insert the **MicroSB card** into the Open Book device
+1. Put the **Pico** in _Bootloader mode_ by by performing one of the following methods to power cycle the device -
+  a. With the **BOOTSEL Button (A)** on the **Pico** held down, do not release until you perform one of the following to power cycle the device...
+  a. ...with the **Power Switch (C)** in ON position (up towards the **Pico**), and the **USB Cable (D)** plugged into a computer, press the **Reset Button (B)**
+  a. ...with the **USB Cable (D)** plugged into a computer, turn the **Power Switch (C)** from OFF to ON (up towards the **Pico**)
+  a. ...with the **Power Switch (C)** ON (up towards the **Pico**), plug in the **USB Cable (D)** to a computer
+  a. ...release the **BOOTSEL Button (A)** ![IMG_7607](https://user-images.githubusercontent.com/6147298/233689032-d98f5df7-61f7-4d28-87d1-2128ab1556c6.jpg)
+1. If methods b, c, or d was performed correctly- holding down and releasing the **BOOTSEL Button** after, you should now see a new _Mass Storage device mounted on your computer_ (like a flash drive) called `RPI-RP2`
+1. Drag and drop `libros-LATEST.uf2` into `RPI-RP2`, the **Pico** will automatically detect the new file, power cycle and start up
+1. If done correctly, with the `babel.bin` file on the **MicroSD card**, you should see the following screen, only the first time - ![IMG_6560](https://user-images.githubusercontent.com/6147298/233689007-2805c98b-d974-4f66-98fa-a1b824f24ee5.jpg)
+1. Then finally, if left to complete on a correctly assembled device, you should now be at the My Library screen of your new Open Book
