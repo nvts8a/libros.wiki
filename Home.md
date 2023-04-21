@@ -4,8 +4,6 @@ Here you will find the find a, hopefully, simple run down of all the features an
 
 ### [First Time Setup](https://github.com/nvts8a/libros/wiki/First-Time-Setup)
 
-### Open Book User Manual
-
-### Updating the Open Book
+### The Open Book User Manual
 
 ### Submitting Bugs, Feature Requests, or Helping Out
