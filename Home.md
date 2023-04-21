@@ -1,9 +1,5 @@
-Welcome to the libros wiki!
+Welcome to the libros wiki! Here you will find the find a, hopefully, simple run down of all the features and controls of an Open Book using the libros firmware.
 
-Here you will find the find a, hopefully, simple run down of all the features and controls of an Open Book using the libros firmware.
-
-### [First Time Setup](https://github.com/nvts8a/libros/wiki/First-Time-Setup)
-
-### The Open Book User Manual
-
-### Submitting Bugs, Feature Requests, or Helping Out
+1. [First Time Setup](https://github.com/nvts8a/libros/wiki/First-Time-Setup)
+1. The Open Book User Manual
+1. Helping Out (Bugs, Feature Requests, etc)
