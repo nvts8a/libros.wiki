@@ -2,4 +2,4 @@ Welcome to the libros wiki! Here you will find the find a, hopefully, simple run
 
 1. [First Time Setup](https://github.com/nvts8a/libros/wiki/First-Time-Setup)
 1. The Open Book User Manual
-1. Helping Out (Bugs, Feature Requests, etc)
+1. [Helping Out](https://github.com/nvts8a/libros/wiki/Helping-Out) (Bugs, Feature Requests, etc)
