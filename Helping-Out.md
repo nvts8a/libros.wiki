@@ -1,5 +1,5 @@
 # THIS IS WIP
-_These are mostly notes of things I don't want to forget, please don't use this as documentation_
+_These are mostly notes of things I don't want to forget when I get around to polishing this, please don't use this as documentation yet, or if you do, don't blame me_
 
 ## Bugs and Issues
 
