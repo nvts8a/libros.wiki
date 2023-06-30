@@ -4,7 +4,7 @@ _These are mostly notes of things I don't want to forget when I get around to po
 ## Bugs and Issues
 
 ## Feature Requests
-
+https://github.com/nvts8a/libros/issues/new?assignees=nvts8a&labels=enhancement%2Clanguage&projects=&template=LANGUAGE-FORM.yml&title=%5BLanguage%5D%3A+
 ## Contributing Code
 
 ## Setting Up Your Dev Environment
