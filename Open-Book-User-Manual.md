@@ -34,6 +34,7 @@ The file `/_OPENBOOK/openbook.conf` currently supports the following options:
 
 | **key** | **value** |
 | --- | --- |
+| `I18N.TAG` | Changes the current language for the OpenBook, a two-character ISO 639-1 language tag, ie `en`. Defaults to English if the key is not present or the language is missing or misconfigured. |
 | `LOG.DEBUG` | `1` enables debug level logging. This will slow down many process as writing to the SD is costly. |
 | `LOG.TRUNCATE` | `1` enables log file truncating, this will clear the log file and start a new one on every boot. |
 
